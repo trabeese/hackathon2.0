@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "u_demo",
+      "name": "Demo Student",
+      "studentId": "00000001",
+      "password": "demo"
+    }
+  ],
+  "listings": [
+    {
+      "id": 1,
+      "title": "Calculus Textbook - Stewart",
+      "desc": "2nd edition, minor highlights",
+      "price": 35,
+      "category": "textbooks",
+      "studentId": "00000001",
+      "media": [],
+      "createdAt": "2025-01-01T00:00:00Z"
+    }
+  ]
+}
